@@ -20,7 +20,7 @@ const tours = [
   { type: "HERITAGE JOURNEY", name: "Malacca", detail: "Dutch Square, A Famosa, Jonker Street and historic landmarks.", duration: "Full day", image: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dutch_Square_Malacca.JPG" },
   { type: "ISLAND GETAWAY", name: "Pangkor Island", detail: "Relaxed island atmosphere, coastal views and peaceful beaches.", duration: "Full day / Multi-day", image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=1100&q=85" },
   { type: "SCENIC HIGHLANDS", name: "Penang Hill", detail: "Funicular railway, panoramic views and cool hilltop air.", duration: "Full day", image: "https://commons.wikimedia.org/wiki/Special:FilePath/Penang_Hill_in_2023_02.jpg?width=1100" },
-  { type: "TROPICAL ESCAPE", name: "Perhentian Islands", detail: "Turquoise water, beautiful beaches and private group tour options.", duration: "Full day / 2 days 1 night", image: "/terengganu-tour-live.svg" },
+  { type: "TROPICAL ESCAPE", name: "Perhentian Islands", detail: "Turquoise water, beautiful beaches and private group tour options.", duration: "Full day / 2 days 1 night", image: "/perhentian-islands.png" },
 ];
 
 const transport = [
